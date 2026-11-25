@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jialum <jialum@student.42kl.edu.my>        +#+  +:+       +#+        */
+/*   By: jialum <jialum@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 13:57:46 by jialum            #+#    #+#             */
-/*   Updated: 2026/11/23 16:06:34 by jialum           ###   ########.fr       */
+/*   Updated: 2026/11/25 17:34:49 by jialum           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include <libft.h>
 
 size_t	strlen(const char *s)
 {

@@ -3,13 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jialum <jialum@student.42kl.edu.my>        +#+  +:+       +#+        */
+/*   By: jialum <jialum@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 16:06:49 by jialum            #+#    #+#             */
-/*   Updated: 2026/11/23 18:03:19 by jialum           ###   ########.fr       */
+/*   Updated: 2026/11/25 18:31:53 by jialum           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <libft.h>
 void	*memset(void *s, int c, size_t n)
-{
+
 	

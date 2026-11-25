@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jialum <jialum@student.42kl.edu.my>        +#+  +:+       +#+        */
+/*   By: jialum <jialum@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 18:12:10 by jialum            #+#    #+#             */
-/*   Updated: 2026/11/23 21:11:36 by jialum           ###   ########.fr       */
+/*   Updated: 2026/11/25 17:25:44 by jialum           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,22 @@ int	ft_atoi(char *str)
 {
 	int	neg;
 	int	res;
+	int	i;
 
-	neg = 1;
+	neg = 0;
 	res = 0;
-	while (*str == ' ' || (str >= 9 && str <= 13))
-		*str++;
-	while
+	i = 0;
+	while (str[i] == ' ' || (str[i] >= 9 && str[i] <= 13))
+		i++;
+	if (str[i] == '+' || str[i] == '-')
+	{
+		if (str[i] == '-')
+			neg *= -1;
+	}	i++;
+	while (str[i] >= '0' && str[i] <= '9')
+	{
+		res = res * 10 + (str[i] - '0');
+		i++;
+	}
+	return (res * neg);
+}
