@@ -6,13 +6,13 @@
 /*   By: jialum <jialum@student.42kl.edu.my>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/23 13:57:46 by jialum           #+#    #+#              */
-/*   Updated: 2026/11/29 23:35:09 by jialum          ###   ########.fr        */
+/*   Updated: 2026/12/06 19:44:10 by jialum          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	strlen(const char *s)
+size_t	ft_strlen(const char *s)
 {
 	size_t	l;
 

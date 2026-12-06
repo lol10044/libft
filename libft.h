@@ -6,13 +6,16 @@
 /*   By: jialum <jialum@student.42kl.edu.my>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/25 17:23:44 by jialum           #+#    #+#              */
-/*   Updated: 2026/12/04 19:21:19 by jialum          ###   ########.fr        */
+/*   Updated: 2026/12/06 20:58:46 by jialum          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdint.h>
-#include <stdlib.h>
+#ifndef LIBFT_H
+# define LIBFT_H
+
+# include <stddef.h>
+# include <stdint.h>
+# include <stdlib.h>
 
 int	ft_atoi(char *str);
 
@@ -40,6 +43,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n);
 
 void	*ft_memset(void *s, int c, size_t n);
 
+char	*ft_substr(char const *s, unsigned int start, size_t len);
+
 char	*ft_strchr(const char *s, int c);
 
 char	*ft_strdup(const char *s);
@@ -48,7 +53,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size);
 
 size_t	ft_strlcpy(char *dest, const char *src, size_t size);
 
-size_t	strlen(const char *s);
+size_t	ft_strlen(const char *s);
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n);
 
@@ -59,3 +64,5 @@ char	*ft_strrchr(const char *s, int c);
 int	ft_tolower(int c);
 
 int	ft_toupper(int c);
+
+#endif
