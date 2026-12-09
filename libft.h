@@ -6,7 +6,7 @@
 /*   By: jialum <jialum@student.42kl.edu.my>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/25 17:23:44 by jialum           #+#    #+#              */
-/*   Updated: 2026/12/06 20:58:46 by jialum          ###   ########.fr        */
+/*   Updated: 2026/12/08 20:57:25 by jialum          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,7 @@
 # include <stddef.h>
 # include <stdint.h>
 # include <stdlib.h>
+# include <unistd.h>
 
 int	ft_atoi(char *str);
 
@@ -44,6 +45,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n);
 void	*ft_memset(void *s, int c, size_t n);
 
 char	*ft_substr(char const *s, unsigned int start, size_t len);
+
+char	*ft_strtrim(char const *s1, char const *set);
 
 char	*ft_strchr(const char *s, int c);
 

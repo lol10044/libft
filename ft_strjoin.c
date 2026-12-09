@@ -1,39 +1,31 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                       :::      ::::::::    */
-/*   main.c                                            :+:      :+:    :+:    */
+/*   ft_strjoin.c                                      :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
 /*   By: jialum <jialum@student.42kl.edu.my>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/12/06 20:45:22 by jialum           #+#    #+#              */
-/*   Updated: 2026/12/06 20:45:22 by jialum          ###   ########.fr        */
+/*   Created: 2026/12/06 21:26:30 by jialum           #+#    #+#              */
+/*   Updated: 2026/12/07 17:33:55 by jialum          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <stdlib.h>
 #include "libft.h"
 
-static void	test(const char *s, unsigned int start, size_t len)
+char	*ft_strjoin(char const *s1, char const *s2)
 {
-	char	*r;
+	char	*join;
+	size_t	len1;
+	size_t	len2;
+	size_t	total;
 
-	r = ft_substr(s, start, len);
-	printf("(\"%s\", %u, %zu) -> [%s]\n", s, start, len, r);
-	free(r);
-}
-
-int	main(void)
-{
-	test("hello", 1, 3);
-	// [ell]
-	test("hello", 3, 100);
-	// [lo]
-	test("hello", 10, 3);
-	// []
-	test("hello", 1, 0);
-	// []
-	test("", 0, 5);
-	// []
-	return (0);
+	len1 = ft_strlen(s1);
+	len2 = ft_strlen(s2);
+	total = len1 + len2;
+	join = malloc(total + 1);
+	if (!join)
+		return (NULL);
+	ft_strlcpy(join, s1, total + 1);
+	ft_strlcat(join, s2, total + 1);
+	return (join);
 }

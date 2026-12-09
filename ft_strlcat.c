@@ -6,7 +6,7 @@
 /*   By: jialum <jialum@student.42kl.edu.my>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/03 12:23:38 by jialum           #+#    #+#              */
-/*   Updated: 2026/12/03 18:55:17 by jialum          ###   ########.fr        */
+/*   Updated: 2026/12/06 21:13:56 by jialum          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst_len = ft_strlen(dst);
 	src_len = ft_strlen(src);
 	i = 0;
-	if (dst_len == size)
+	if (dst_len >= size)
 		return (size + src_len);
 	while (src[i] && (dst_len + i + 1) < size)
 	{
