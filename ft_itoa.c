@@ -6,7 +6,7 @@
 /*   By: jialum <jialum@student.42kl.edu.my>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/09 19:04:16 by jialum           #+#    #+#              */
-/*   Updated: 2026/12/09 20:46:48 by jialum          ###   ########.fr        */
+/*   Updated: 2026/12/12 09:08:52 by jialum          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,7 @@ char	*ft_itoa(int n)
 	res[len] = '\0';
 	while (len > 0)
 	{
-		res[len - 1] = num % 10;
+		res[len - 1] = num % 10 + 1;
 		num = num / 10;
 		len--;
 	}
