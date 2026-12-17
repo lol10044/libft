@@ -6,7 +6,7 @@
 /*   By: jialum <jialum@student.42kl.edu.my>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/08 11:02:15 by jialum           #+#    #+#              */
-/*   Updated: 2026/12/12 09:08:51 by jialum          ###   ########.fr        */
+/*   Updated: 2026/12/12 11:38:41 by jialum          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ static size_t	count_words(char const *s, char c)
 	return (count);
 }
 
-static char	**free_all(char *arr, size_t n)
+static char	**free_all(char **arr, size_t n)
 {
 	size_t	i;
 
@@ -42,7 +42,7 @@ static char	**free_all(char *arr, size_t n)
 	return (NULL);
 }
 
-static	word_len(char const *s, size_t start, char c)
+static size_t	word_len(char const *s, size_t start, char c)
 {
 	size_t	len;
 
