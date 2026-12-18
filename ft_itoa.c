@@ -45,7 +45,7 @@ char	*ft_itoa(int n)
 	res[len] = '\0';
 	while (len > 0)
 	{
-		res[len - 1] = num % 10 + 1;
+		res[len - 1] = num % 10 + '0';
 		num = num / 10;
 		len--;
 	}
